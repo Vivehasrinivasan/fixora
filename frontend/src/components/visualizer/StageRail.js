@@ -1,12 +1,13 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { CheckCircle, Circle, ChevronRight, Package, GitBranch, Brain, Cpu, BarChart3 } from 'lucide-react';
+import { CheckCircle, Circle, ChevronRight, Package, GitBranch, Brain, Cpu, BarChart3, Network } from 'lucide-react';
 
 const STAGE_ICONS = {
   discovery: Package,
   ast_walk: GitBranch,
   llm_phase1: Brain,
   llm_phase2: Cpu,
+  bfs_call_graph: Network,
   scan_comparison: BarChart3,
 };
 

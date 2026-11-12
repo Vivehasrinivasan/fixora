@@ -8,6 +8,7 @@ import DiscoveryStage from '../components/visualizer/DiscoveryStage';
 import ASTWalkStage from '../components/visualizer/ASTWalkStage';
 import LLMPhase1Stage from '../components/visualizer/LLMPhase1Stage';
 import LLMPhase2Stage from '../components/visualizer/LLMPhase2Stage';
+import BFSCallGraphStage from '../components/visualizer/BFSCallGraphStage';
 import ComparisonStage from '../components/visualizer/ComparisonStage';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -57,6 +58,7 @@ const STAGE_COMPONENTS = {
   ast_walk: ASTWalkStage,
   llm_phase1: LLMPhase1Stage,
   llm_phase2: LLMPhase2Stage,
+  bfs_call_graph: BFSCallGraphStage,
   scan_comparison: ComparisonStage,
 };
 

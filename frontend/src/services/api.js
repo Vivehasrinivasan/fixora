@@ -196,6 +196,16 @@ export const api = {
     return response.data;
   },
 
+  getBFSTrace: async (scanId) => {
+    const response = await axios.get(`${API}/visualizer/bfs-trace/${scanId}`, { headers: getHeaders() });
+    return response.data;
+  },
+
+  getBFSDemoTrace: async () => {
+    const response = await axios.get(`${API}/visualizer/bfs-demo`, { headers: getHeaders() });
+    return response.data;
+  },
+
   getScanDebug: async (repoId) => {
     const response = await axios.get(
       `${API}/ai-debug/repo/${repoId}`,
